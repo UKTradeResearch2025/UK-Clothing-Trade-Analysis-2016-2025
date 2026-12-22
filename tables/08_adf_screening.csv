@@ -1,0 +1,9 @@
+HS,Flow,Transformation,Input N,ADF lags,ADF t,Simulated 5% critical value,Monte Carlo p,Decision
+61,Import,Log level,120,12,-2.222030233,-3.370747237,0.4293141372,Do not reject unit root
+61,Import,First log difference,119,12,-4.032183375,-2.835577427,0.001799640072,Reject unit root
+62,Import,Log level,120,12,-3.023386257,-3.370747237,0.1097780444,Do not reject unit root
+62,Import,First log difference,119,12,-4.087583561,-2.835577427,0.001599680064,Reject unit root
+61,Export,Log level,120,12,-2.304059328,-3.370747237,0.3829234153,Do not reject unit root
+61,Export,First log difference,119,12,-3.859925801,-2.835577427,0.002799440112,Reject unit root
+62,Export,Log level,120,12,-2.440065208,-3.370747237,0.3131373725,Do not reject unit root
+62,Export,First log difference,119,12,-3.930204437,-2.835577427,0.002399520096,Reject unit root

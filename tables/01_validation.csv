@@ -1,0 +1,16 @@
+Check,Expected,Observed,Result
+Expected monthly observations,480,480,Pass
+Missing keys,0,0,Pass
+Unexpected keys,0,0,Pass
+Duplicate monthly keys,0,0,Pass
+Blank trade values,0,0,Pass
+Non-positive trade values,0,0,Pass
+Date inconsistent with year/month,0,0,Pass
+Monthly to annual value discrepancy GBP,0,0,Pass
+Annual to partner value discrepancy GBP,0,0,Pass
+Monthly to record-category discrepancy GBP,0,0,Pass
+Matched import discrepancy GBP,0,0,Pass
+Matched export discrepancy GBP,0,0,Pass
+Matched balance discrepancy GBP,0,0,Pass
+Import source-record count,3070932,3070932,Pass
+Export source-record count,1819157,1819157,Pass
